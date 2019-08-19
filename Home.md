@@ -1,1 +1,1 @@
-Welcome to the owlcms4 wiki!
+Full documentation is found at https://jflamy.github.io/owlcms4/
